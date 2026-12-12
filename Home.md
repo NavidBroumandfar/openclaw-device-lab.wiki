@@ -1,5 +1,7 @@
 # OpenClaw Device Lab
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/openclaw-device-lab/images/guide.png" alt="A dated request and a device whose present status is unresolved.">
+
 **Yesterday’s approval request is still visible. What can we conclude about the device today?**
 
 This is a decision-record exercise for a disposable lab. A request appearing on a list establishes that an entry is visible. Deciding whether it still represents the current device requires a separate observation.
